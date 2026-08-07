@@ -1,3 +1,3 @@
 # ENLACE
 
-> Aprender · Construir · Compartir
+Colectivo de Ciberseguridad

@@ -17,5 +17,3 @@ Las diferencias técnicas son bienvenidas.
 La falta de respeto no.
 
 > **Debatimos ideas. Respetamos personas.**
-
-El código de conducta completo estará disponible en:

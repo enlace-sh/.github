@@ -12,4 +12,5 @@ Creemos que la ciberseguridad mejora cuando el conocimiento se comparte, cuando 
 
 ## Más:
 
-Nuestros principios están definidos en el [Manifiesto de ENLACE.](./MANIFIESTO.md)
+* Nuestros principios están definidos en el [Manifiesto de ENLACE](./MANIFIESTO.md).
+* El [Código de Conducta](./CODE_OF_CONDUCT,md) rige nuestras interacciones.

@@ -1,2 +1,3 @@
-# .github
-Acerca de ENLACE
+# ENLACE
+
+> Aprender · Construir · Compartir

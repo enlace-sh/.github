@@ -11,7 +11,7 @@ Inspirado en el espíritu práctico de campo y la filosofía abierta de las dist
 | Proyecto | Descripción | Stack / Hardware | Estado |
 | :--- | :--- | :--- | :--- |
 | **[rsnmt](https://github.com/enlace-sh/rsnmt)** | *Really Simple Network Mapping Tool.* App Flask minimalista que ejecuta escaneos `nmap` sin privilegios, guarda resultados en SQLite y expone una API REST y GUI web. | Python 3.10+, Flask, SQLite, `nmap` | Activo |
-| **JORSH** | Firmware experimental y educativo para visualizar y experimentar con Wi-Fi y BLE en formato portátil y accesible. | ESP32-2432S028 (CYD) | En desarrollo |
+| **[JORSH](https://github.com/enlace-sh/jorsh)** | Firmware experimental y educativo para visualizar y experimentar con Wi-Fi y BLE en formato portátil y accesible. | ESP32-2432S028 (CYD) | En desarrollo |
 
 ## Filosofía
 

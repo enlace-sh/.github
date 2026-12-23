@@ -1,3 +1,3 @@
 # ENLACE
 
-Colectivo de Ciberseguridad
+Proyecto de Ciberseguridad
